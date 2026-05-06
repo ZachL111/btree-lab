@@ -1,0 +1,28 @@
+{
+  "repo": "btree-lab",
+  "language": "Rust",
+  "category": "Databases",
+  "goal": "Implement in-memory B-tree splits, lookups, and range scans.",
+  "weights": {
+    "signal": 2,
+    "slack": 1,
+    "confidence": 2,
+    "drag": 4
+  },
+  "thresholds": {
+    "ship": 204,
+    "watch": 101
+  },
+  "properties": [
+    "raising signal cannot reduce score",
+    "raising drag cannot improve score",
+    "lane labels must match configured thresholds",
+    "golden fixture ids must remain unique"
+  ],
+  "fixture_files": [
+    "fixtures/golden/scoreboard.csv",
+    "fixtures/golden/lane-matrix.csv",
+    "fixtures/fuzz/mutations.csv",
+    "fixtures/fuzz/boundary-cases.jsonl"
+  ]
+}
