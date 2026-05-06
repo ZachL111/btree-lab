@@ -1,0 +1,7 @@
+name,demand,capacity,latency,risk,weight,score,decision,reason
+baseline,62,84,14,10,7,140,review,databases baseline scenario exercises the review path for bounded failure handling
+pressure,86,71,30,21,10,89,review,databases pressure scenario exercises the review path for bounded failure handling
+surge,101,97,21,15,11,198,accept,databases surge scenario keeps the local fixture within the modeled acceptance band
+degraded,66,63,31,26,7,12,review,databases degraded scenario exercises the review path for bounded failure handling
+recovery,92,102,17,12,10,207,accept,databases recovery scenario keeps the local fixture within the modeled acceptance band
+boundary,70,83,22,17,10,109,review,databases boundary scenario exercises the review path for bounded failure handling
